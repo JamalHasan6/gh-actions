@@ -1,0 +1,12 @@
+name: Practice Workflow
+on: workflow_dispatch #Manually creates the workflow
+
+jobs:
+  practice-job:
+    runs-on: ubuntu-latest #define runner
+    steps:
+      - name: Print greeting
+        run: echo "Hello World"
+      - name: Print goodbye
+        run: echo "Good Bye"
+        
